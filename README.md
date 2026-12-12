@@ -686,6 +686,7 @@ Leetcode Solutions
 | [4065-count-sequences-to-k](https://github.com/RAJ8664/Leetcode/tree/master/4065-count-sequences-to-k) |
 | [4074-count-subarrays-with-majority-element-i](https://github.com/RAJ8664/Leetcode/tree/master/4074-count-subarrays-with-majority-element-i) |
 | [4075-count-subarrays-with-majority-element-ii](https://github.com/RAJ8664/Leetcode/tree/master/4075-count-subarrays-with-majority-element-ii) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/RAJ8664/Leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4105-smallest-unique-subarray](https://github.com/RAJ8664/Leetcode/tree/master/4105-smallest-unique-subarray) |
 | [4115-minimum-distance-between-three-equal-elements-i](https://github.com/RAJ8664/Leetcode/tree/master/4115-minimum-distance-between-three-equal-elements-i) |
 | [4119-minimum-distance-between-three-equal-elements-ii](https://github.com/RAJ8664/Leetcode/tree/master/4119-minimum-distance-between-three-equal-elements-ii) |
@@ -876,6 +877,7 @@ Leetcode Solutions
 | [3957-sum-of-perfect-square-ancestors](https://github.com/RAJ8664/Leetcode/tree/master/3957-sum-of-perfect-square-ancestors) |
 | [3964-number-of-zigzag-arrays-ii](https://github.com/RAJ8664/Leetcode/tree/master/3964-number-of-zigzag-arrays-ii) |
 | [4065-count-sequences-to-k](https://github.com/RAJ8664/Leetcode/tree/master/4065-count-sequences-to-k) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/RAJ8664/Leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4135-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/RAJ8664/Leetcode/tree/master/4135-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [4136-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/RAJ8664/Leetcode/tree/master/4136-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [4139-minimum-absolute-distance-between-mirror-pairs](https://github.com/RAJ8664/Leetcode/tree/master/4139-minimum-absolute-distance-between-mirror-pairs) |
@@ -1179,6 +1181,7 @@ Leetcode Solutions
 | [3958-minimum-removals-to-balance-array](https://github.com/RAJ8664/Leetcode/tree/master/3958-minimum-removals-to-balance-array) |
 | [3965-earliest-finish-time-for-land-and-water-rides-i](https://github.com/RAJ8664/Leetcode/tree/master/3965-earliest-finish-time-for-land-and-water-rides-i) |
 | [3967-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/RAJ8664/Leetcode/tree/master/3967-earliest-finish-time-for-land-and-water-rides-ii) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/RAJ8664/Leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Design
 |  |
 | ------- |
@@ -2153,6 +2156,7 @@ Leetcode Solutions
 | [3967-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/RAJ8664/Leetcode/tree/master/3967-earliest-finish-time-for-land-and-water-rides-ii) |
 | [4005-maximum-total-subarray-value-i](https://github.com/RAJ8664/Leetcode/tree/master/4005-maximum-total-subarray-value-i) |
 | [4007-maximum-total-subarray-value-ii](https://github.com/RAJ8664/Leetcode/tree/master/4007-maximum-total-subarray-value-ii) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/RAJ8664/Leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Data Stream
 |  |
 | ------- |
