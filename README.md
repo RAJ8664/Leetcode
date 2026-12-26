@@ -695,6 +695,7 @@ Leetcode Solutions
 | [4115-minimum-distance-between-three-equal-elements-i](https://github.com/RAJ8664/Leetcode/tree/master/4115-minimum-distance-between-three-equal-elements-i) |
 | [4119-minimum-distance-between-three-equal-elements-ii](https://github.com/RAJ8664/Leetcode/tree/master/4119-minimum-distance-between-three-equal-elements-ii) |
 | [4139-minimum-absolute-distance-between-mirror-pairs](https://github.com/RAJ8664/Leetcode/tree/master/4139-minimum-absolute-distance-between-mirror-pairs) |
+| [4212-toggle-light-bulbs](https://github.com/RAJ8664/Leetcode/tree/master/4212-toggle-light-bulbs) |
 | [4283-multi-source-flood-fill](https://github.com/RAJ8664/Leetcode/tree/master/4283-multi-source-flood-fill) |
 ## Breadth-First Search
 |  |
@@ -1189,6 +1190,7 @@ Leetcode Solutions
 | [3965-earliest-finish-time-for-land-and-water-rides-i](https://github.com/RAJ8664/Leetcode/tree/master/3965-earliest-finish-time-for-land-and-water-rides-i) |
 | [3967-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/RAJ8664/Leetcode/tree/master/3967-earliest-finish-time-for-land-and-water-rides-ii) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/RAJ8664/Leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+| [4212-toggle-light-bulbs](https://github.com/RAJ8664/Leetcode/tree/master/4212-toggle-light-bulbs) |
 ## Design
 |  |
 | ------- |
@@ -1530,6 +1532,7 @@ Leetcode Solutions
 | [4115-minimum-distance-between-three-equal-elements-i](https://github.com/RAJ8664/Leetcode/tree/master/4115-minimum-distance-between-three-equal-elements-i) |
 | [4119-minimum-distance-between-three-equal-elements-ii](https://github.com/RAJ8664/Leetcode/tree/master/4119-minimum-distance-between-three-equal-elements-ii) |
 | [4139-minimum-absolute-distance-between-mirror-pairs](https://github.com/RAJ8664/Leetcode/tree/master/4139-minimum-absolute-distance-between-mirror-pairs) |
+| [4212-toggle-light-bulbs](https://github.com/RAJ8664/Leetcode/tree/master/4212-toggle-light-bulbs) |
 ## Trie
 |  |
 | ------- |
@@ -1985,6 +1988,7 @@ Leetcode Solutions
 | [3931-process-string-with-special-operations-i](https://github.com/RAJ8664/Leetcode/tree/master/3931-process-string-with-special-operations-i) |
 | [3939-process-string-with-special-operations-ii](https://github.com/RAJ8664/Leetcode/tree/master/3939-process-string-with-special-operations-ii) |
 | [3974-xor-after-range-multiplication-queries-i](https://github.com/RAJ8664/Leetcode/tree/master/3974-xor-after-range-multiplication-queries-i) |
+| [4212-toggle-light-bulbs](https://github.com/RAJ8664/Leetcode/tree/master/4212-toggle-light-bulbs) |
 ## Doubly-Linked List
 |  |
 | ------- |
