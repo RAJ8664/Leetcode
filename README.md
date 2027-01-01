@@ -1257,6 +1257,7 @@ Leetcode Solutions
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/RAJ8664/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0173-binary-search-tree-iterator](https://github.com/RAJ8664/Leetcode/tree/master/0173-binary-search-tree-iterator) |
 | [0209-minimum-size-subarray-sum](https://github.com/RAJ8664/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/RAJ8664/Leetcode/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/RAJ8664/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0327-count-of-range-sum](https://github.com/RAJ8664/Leetcode/tree/master/0327-count-of-range-sum) |
 | [0410-split-array-largest-sum](https://github.com/RAJ8664/Leetcode/tree/master/0410-split-array-largest-sum) |
@@ -2915,4 +2916,8 @@ Leetcode Solutions
 |  |
 | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/RAJ8664/Leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/RAJ8664/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
